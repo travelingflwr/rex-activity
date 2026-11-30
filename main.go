@@ -49,6 +49,8 @@ func main() {
 		err = runRexInstall(args)
 	case "render":
 		err = runRender(args)
+	case "version", "-v", "--version":
+		fmt.Println("rex-activity", version)
 	case "help", "-h", "--help":
 		fmt.Print(usage)
 	default:

@@ -1,3 +1,5 @@
 rex-activity
 *.png
 !docs/*.png
+rex-activity-linux-*
+/dist/

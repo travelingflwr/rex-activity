@@ -141,12 +141,9 @@ func runRexInstall(args []string) error {
 		return nil
 	}
 
-	self, err := os.Executable()
+	self, err := selfPath()
 	if err != nil {
 		return err
-	}
-	if p, err := filepath.EvalSymlinks(self); err == nil {
-		self = p
 	}
 	if err := os.MkdirAll(dir, 0o755); err != nil {
 		return err

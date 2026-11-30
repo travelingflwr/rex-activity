@@ -40,13 +40,21 @@ For SSH, the host's alias must be its Rex label in lower case, and key login mus
 
 ## Install
 
-You need Go 1.27 or later and Rex.
+You need Rex. On macOS or Linux, with Homebrew:
+
+```sh
+brew trust travelingflwr/tap   # newer Homebrew asks you to trust a tap first
+brew install travelingflwr/tap/rex-activity
+rex-activity show              # opens it in a pane beside yours
+```
+
+Or download a build from [Releases](https://github.com/travelingflwr/rex-activity/releases),
+or build it yourself with Go 1.27 or later:
 
 ```sh
 git clone https://github.com/travelingflwr/rex-activity
 cd rex-activity
 make install            # builds ~/.local/bin/rex-activity
-rex-activity show       # opens it in a pane beside yours
 ```
 
 Or run `rex-activity` in any pane.
